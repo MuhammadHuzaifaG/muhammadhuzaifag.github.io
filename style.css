@@ -3120,3 +3120,95 @@ html[data-theme="dark"] .skill-card svg {
         display: none !important;
     }
 }
+/* ==========================================
+   PARTNER LOGO INFINITE CAROUSEL
+   ========================================== */
+.partners-section {
+    overflow: hidden;
+}
+
+.partners-marquee {
+    width: 100%;
+    overflow: hidden;
+    padding: 1rem 0;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.partners-track {
+    display: flex;
+    width: max-content;
+    animation: partners-scroll 32s linear infinite;
+    will-change: transform;
+}
+
+.partners-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 3rem;
+    padding-right: 3rem;
+}
+
+.partner-logo {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 64px;
+    padding: 0.75rem 1rem;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.partner-logo:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+}
+
+.partner-logo img {
+    display: block;
+    max-width: 100%;
+    max-height: 32px;
+    object-fit: contain;
+    opacity: 0.8;
+    transition: opacity var(--transition-fast);
+}
+
+.partner-logo:hover img {
+    opacity: 1;
+}
+
+.partners-marquee:hover .partners-track {
+    animation-play-state: paused;
+}
+
+@keyframes partners-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (max-width: 576px) {
+    .partners-group {
+        gap: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .partner-logo {
+        width: 125px;
+        height: 56px;
+    }
+
+    .partner-logo img {
+        max-height: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .partners-track {
+        animation: none;
+    }
+}
