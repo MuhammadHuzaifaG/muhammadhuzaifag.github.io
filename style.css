@@ -3130,7 +3130,7 @@ html[data-theme="dark"] .skill-card svg {
 .partners-marquee {
     width: 100%;
     overflow: hidden;
-    padding: 1rem 0;
+    padding: 1.5rem 0;
     mask-image: linear-gradient(
         to right,
         transparent,
@@ -3158,22 +3158,37 @@ html[data-theme="dark"] .skill-card svg {
     display: flex;
     flex: 0 0 auto;
     align-items: center;
-    gap: 3rem;
-    padding-right: 3rem;
+    gap: 2rem;
+    padding-right: 2rem;
 }
 
+/* Same-size circular frame for every logo */
 .partners-group img {
     display: block;
-    flex: 0 0 auto;
-    width: 140px;
-    height: 48px;
+    box-sizing: border-box;
+    flex: 0 0 88px;
+    width: 88px;
+    height: 88px;
+    padding: 16px;
     object-fit: contain;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background: var(--bg-glass);
     opacity: 0.85;
-    transition: opacity var(--transition-fast);
+    box-shadow: var(--shadow-subtle);
+    transition:
+        transform var(--transition-fast),
+        opacity var(--transition-fast),
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
 }
 
+/* Hover highlight */
 .partners-group img:hover {
     opacity: 1;
+    transform: translateY(-5px) scale(1.06);
+    border-color: var(--accent-text);
+    box-shadow: var(--shadow-glow);
 }
 
 .partners-marquee:hover .partners-track {
@@ -3192,13 +3207,15 @@ html[data-theme="dark"] .skill-card svg {
 
 @media (max-width: 576px) {
     .partners-group {
-        gap: 1.5rem;
-        padding-right: 1.5rem;
+        gap: 1.25rem;
+        padding-right: 1.25rem;
     }
 
     .partners-group img {
-        width: 110px;
-        height: 40px;
+        flex-basis: 72px;
+        width: 72px;
+        height: 72px;
+        padding: 13px;
     }
 }
 
