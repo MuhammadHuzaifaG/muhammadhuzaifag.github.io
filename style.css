@@ -3150,11 +3150,10 @@ html[data-theme="dark"] .skill-card svg {
 .partners-track {
     display: flex;
     width: max-content;
-    margin-inline: auto;
+    margin: 0;
     animation: partners-scroll 32s linear infinite;
     will-change: transform;
 }
-
 .partners-group {
     display: flex;
     flex: 0 0 auto;
@@ -3194,16 +3193,17 @@ html[data-theme="dark"] .skill-card svg {
     animation-play-state: paused;
 }
 
+/* Start just beyond the right edge, then move left by one logo set.
+   The duplicated set makes the restart seamless. */
 @keyframes partners-scroll {
     from {
-        transform: translateX(0);
+        transform: translateX(100vw);
     }
 
     to {
-        transform: translateX(-50%);
+        transform: translateX(calc(100vw - 50%));
     }
 }
-
 @media (max-width: 576px) {
     .partners-group {
         gap: 2rem;
