@@ -214,135 +214,12 @@
         </div>
     </section>
 
-    <!-- ==========================================
-     LIVE INTERACTIVE KPI ANALYTICS DASHBOARD
-     ========================================== -->
-<section id="dashboard" class="section-padding">
-    <div class="container">
-        
-        <!-- Section Header -->
-        <div class="section-header text-center">
-            <span class="section-badge"><i class="fa-solid fa-chart-column"></i> EXECUTIVE INTELLIGENCE</span>
-            <h2 class="section-title">Interactive <span class="highlight">KPI Analytics Dashboard</span></h2>
-            <p class="section-subtitle">Demonstrating data aggregation, dynamic filters, updates, and executive decision-making metrics.</p>
-        </div>
-
-        <!-- Dashboard Main Outer Container -->
-        <div class="dashboard-frame">
-            
-            <!-- Horizontal Filter Bar (Scrollable on Mobile) -->
-            <div class="dashboard-filter-bar">
-                <span class="filter-label"><i class="fa-solid fa-filter"></i> Dataset View:</span>
-                <button class="filter-btn active" data-view="sales"><i class="fa-solid fa-cart-shopping"></i> Sales Performance</button>
-                <button class="filter-btn" data-view="retention"><i class="fa-solid fa-users"></i> Retention Analytics</button>
-                <button class="filter-btn" data-view="scraping"><i class="fa-solid fa-bug"></i> Scraping Throughput</button>
-                <span class="status-indicator"><span class="pulse-dot"></span> Analytics</span>
-            </div>
-
-            <!-- Top 4 KPI Metric Cards -->
-            <div class="kpi-grid">
-                
-                <!-- KPI Card 1 -->
-                <div class="kpi-card">
-                    <div class="kpi-header">
-                        <span class="kpi-title">Gross Revenue Pipeline</span>
-                        <span class="kpi-icon icon-cyan"><i class="fa-solid fa-dollar-sign"></i></span>
-                    </div>
-                    <div class="kpi-value" id="kpi-val-1">$148,920.00</div>
-                    <div class="kpi-trend trend-up">
-                        <i class="fa-solid fa-arrow-trend-up"></i>
-                        <span>+18.4% vs previous period</span>
-                    </div>
-                </div>
-
-                <!-- KPI Card 2 -->
-                <div class="kpi-card">
-                    <div class="kpi-header">
-                        <span class="kpi-title">Conversion Efficiency</span>
-                        <span class="kpi-icon icon-green"><i class="fa-solid fa-bullseye"></i></span>
-                    </div>
-                    <div class="kpi-value" id="kpi-val-2">4.82%</div>
-                    <div class="kpi-trend trend-up">
-                        <i class="fa-solid fa-arrow-trend-up"></i>
-                        <span>+2.1% vs target rate</span>
-                    </div>
-                </div>
-
-                <!-- KPI Card 3 -->
-                <div class="kpi-card">
-                    <div class="kpi-header">
-                        <span class="kpi-title">Total Records Harvested</span>
-                        <span class="kpi-icon icon-purple"><i class="fa-solid fa-database"></i></span>
-                    </div>
-                    <div class="kpi-value" id="kpi-val-3">2,841,050</div>
-                    <div class="kpi-trend trend-neutral">
-                        <i class="fa-solid fa-bolt"></i>
-                        <span>1,420 rec/sec live stream</span>
-                    </div>
-                </div>
-
-                <!-- KPI Card 4 -->
-                <div class="kpi-card">
-                    <div class="kpi-header">
-                        <span class="kpi-title">Avg Response Latency</span>
-                        <span class="kpi-icon icon-amber"><i class="fa-solid fa-stopwatch"></i></span>
-                    </div>
-                    <div class="kpi-value" id="kpi-val-4">11.4 ms</div>
-                    <div class="kpi-trend trend-up">
-                        <i class="fa-solid fa-circle-check"></i>
-                        <span>99.9% uptime SLA</span>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Main Charts Grid -->
-            <div class="dashboard-charts-grid">
-                
-                <!-- Line Chart Card -->
-                <div class="dashboard-card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Sales & Revenue Velocity Trends</h3>
-                            <p class="card-subtitle">Aggregated daily transactions across CRM & e-commerce endpoints</p>
-                        </div>
-                        <div class="card-actions">
-                            <button class="icon-btn" title="Refresh Data" id="btn-refresh"><i class="fa-solid fa-rotate"></i></button>
-                            <button class="icon-btn" title="Download Report"><i class="fa-solid fa-download"></i></button>
-                        </div>
-                    </div>
-                    <!-- Relative Container to Lock Canvas Bounds -->
-                    <div class="chart-canvas-container">
-                        <canvas id="lineChart"></canvas>
-                    </div>
-                </div>
-
-                <!-- Doughnut Chart Card -->
-                <div class="dashboard-card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Traffic & Channel Mix</h3>
-                            <p class="card-subtitle">Revenue distribution by source</p>
-                        </div>
-                    </div>
-                    <!-- Relative Container to Lock Canvas Bounds -->
-                    <div class="chart-canvas-container doughnut-container">
-                        <canvas id="doughnutChart"></canvas>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-</section>
-    
     <!-- SECTION 5: PORTFOLIO & ENGINEERING PROJECTS -->
     <section class="portfolio-section" id="portfolio">
         <div class="section-header" data-aos="fade-up">
             <div class="section-badge"><i class="fa-solid fa-laptop-code"></i> Case Studies</div>
-            <h2 class="section-title">Architectural <span>Deployments</span></h2>
-            <p class="section-subtitle">Engineering scalable Web systems and Transforming raw data into business intelligence</p>
+            <h2 class="section-title">Featured BI <span>Projects</span></h2>
+            <p class="section-subtitle">A selection of real-world analytics solutions transforming complex data into clear insights, smarter decisions, and measurable business growth</p>
         </div>
 
         <div class="portfolio-grid">
@@ -359,12 +236,10 @@
                     <div class="project-tags">
                         <span class="tag"><i class="fa-solid fa-chart-line"></i> Tableau BI</span>
                         <span class="tag"><i class="fa-solid fa-gauge-high"></i> KPIs </span>
-                        <span class="tag""><i class="fa-solid fa-filter"></i> Data Cleansing</span>
-                        <span class="tag"><i class="fa-solid fa-file-excel"></i> Excel / VBA</span>
                         <span class="tag"><i class="fa-solid fa-magnifying-glass-chart"></i>EDA</span>                                            
                     </div>
                     <h3 class="project-title">IBM HR DASHBOARD</h3>
-                    <p class="project-desc">Interactive executive tracking dashboard connecting disparate CRM and marketing channels into a single data ecosystem with zero performance lag.</p>
+                    <p class="project-desc">Attrition Tracker analyzing 1,470 employees and 237 attrition cases across compensation, department, and role. It uncovered major pay-gap drivers—showing departing HR and R&D staff earned 49%</p>
                 </div>
             </div>
 
@@ -383,8 +258,8 @@
                         <span class="tag"><i class="fa-solid fa-gauge-high"></i> KPIs </span>
                         <span class="tag""><i class="fa-solid fa-filter"></i> Data Cleansing</span>                                           
                     </div>
-                    <h3 class="project-title">Amazon Marketplace Performance Dashboard</h3>
-                    <p class="project-desc">Amazon Marketplace Performance</p>
+                    <h3 class="project-title">Amazon Marketplace Dashboard</h3>
+                    <p class="project-desc">An interactive Amazon Marketplace Dashboard analyzing 7,190 SKUs, 116.6K units, and ₹78.59M in gross revenue. Designed with dynamic cross-filtering across weekly trends, regional demand, and courier status (109.9K shipped) empowering stakeholders to optimize inventory and fulfillment efficiency.</p>
                 </div>
             </div>
 
@@ -399,12 +274,10 @@
                 </div>
                 <div class="project-content">
                     <div class="project-tags">
-                        <div class="tag"><i class="fa-solid fa-database"></i> MS SQL Server</div>
                         <span class="tag"><i class="fa-brands fa-wordpress"></i> Wordpress</span>
-                        <div class="tag"><i class="fa-solid fa-filter"></i> Data Cleansing</div>
                     </div>
                     <h3 class="project-title">Optimized Wordpress Website</h3>
-                    <p class="project-desc">High-conversion WooCommerce website from the ground up featuring advanced genre filtering & hard-shield security. Delivered a secure, revenue-focused platform and integrated firewalls to protect customer data.</p>
+                    <p class="project-desc">High-conversion website from the ground up featuring advanced genre filtering & hard-shield security. Delivered a secure, revenue-focused platform and integrated firewalls.</p>
                 </div>
             </div>
             
@@ -423,8 +296,8 @@
                         <span class="tag"><i class="fa-solid fa-file-excel"></i> Excel / VBA</span>
                         <span class="tag"><i class="fa-solid fa-chart-pie"></i> Charts</span>
                     </div>
-                    <h3 class="project-title">Sales Revenue Analysis Excel Dashboard</h3>
-                    <p class="project-desc">BI solution designed to track, analyze retail sales operations. the dashboard aggregates transactional data across multiple geographic regions, distribution channels, and product categories to provide insights into revenue generation and operational efficiency. The underlying dataset comprises 2,000 detailed sales records.</p>
+                    <h3 class="project-title">Sales Analysis Excel Dashboard</h3>
+                    <p class="project-desc">BI solution designed to track, analyze retail sales operations. The dashboard aggregates transactional data to provide insights into revenue generation and operational efficiency. The dataset comprises 2,000 detailed sales records.</p>
                 </div>
             </div>
             <!-- Project 5 -->
@@ -439,9 +312,10 @@
                 <div class="project-content">
                     <div class="project-tags">
                         <div class="tag"><i class="fa-solid fa-database"></i>SQL</div>
+                        <div class="tag"><i class="fa-solid fa-database"></i> MS SQL Server</div>
                     </div>
-                    <h3 class="project-title">Relational Database Architecture | SQL</h3>
-                    <p class="project-desc">Designed for enterprise retail management. The solution establishes data integrity using relational constraints, handles bad or inconsistent raw data, provides multi-table reporting capabilities, enforces transactional safety during order placement, and automates auditing through database triggers and stored procedures.</p>
+                    <h3 class="project-title">Relational Database Architecture</h3>
+                    <p class="project-desc">Designed for enterprise retail management. The solution establishes data integrity using relational constraints, enforces transactional safety during order placement</p>
                 </div>
             </div>
             <!-- Project 6 -->
@@ -488,83 +362,13 @@
             </div>
             
             <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
-                <div class="service-icon"><i class="fa-solid fa-spider"></i></div>
-                <h3 class="service-title">Web Scraping & Data Extraction</h3>
-                <p class="service-desc">Reliable web scraping engineered for stability and speed. From handling dynamic rendering and rate-limiting to data cleaning, we build extraction pipelines that safely feed structured datasets into your core analytics and backend systems.</p>
+                <div class="service-icon"><i class="fa-regular fa-snowflake"></i></div>
+                <h3 class="service-title">SQL &amp; Snowflake Solutions</h3>
+                <p class="service-desc">Optimize SQL queries, uncover hidden patterns and actionable insights in your data, and build scalable analytics solutions on Snowflake for large cloud datasets.</p>
             </div>
         </div>
     </section>
-
-<!-- ==========================================
-     STAKEHOLDER WORKFLOW / DATA PIPELINE
-     ========================================== -->
-<section id="pipeline" class="section-padding">
-    <div class="container">
-        <!-- Section Header with Refined High-Trust Copy -->
-        <div class="section-header text-center">
-            <h2 class="section-title">How I Work With <span class="highlight">Data</span></h2>
-            <p class="section-subtitle">A proven 4-stage engineering framework engineered to transform complex datasets into scalable, revenue-driving solutions</p>
-        </div>
-
-        <!-- Outer Boundary Box -->
-        <div class="pipeline-outer-box">
-            <div class="pipeline-flow-wrapper">
-                
-                <!-- Step 1 -->
-                <div class="pipeline-card" data-step="1">
-                    <div class="step-badge">01</div>
-                    <div class="pipeline-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                    <h3 class="pipeline-card-title">1. Audit & Discovery</h3>
-                    <p class="pipeline-card-desc">Analyzes data systems, identifies bottlenecks, and defines clear business KPIs.</p>
-                </div>
-
-                <!-- Animated Connector Arrow 1-2 -->
-                <div class="pipeline-arrow-connector">
-                    <div class="arrow-line"></div>
-                    <i class="fa-solid fa-chevron-right arrow-head"></i>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="pipeline-card" data-step="2">
-                    <div class="step-badge">02</div>
-                    <div class="pipeline-icon"><i class="fa-solid fa-sitemap"></i></div>
-                    <h3 class="pipeline-card-title">2. Architecture & ETL</h3>
-                    <p class="pipeline-card-desc">Builds clean database structures and organizes raw business records.</p>
-                </div>
-
-                <!-- Animated Connector Arrow 2-3 -->
-                <div class="pipeline-arrow-connector">
-                    <div class="arrow-line"></div>
-                    <i class="fa-solid fa-chevron-right arrow-head"></i>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="pipeline-card" data-step="3">
-                    <div class="step-badge">03</div>
-                    <div class="pipeline-icon"><i class="fa-solid fa-chart-line"></i></div>
-                    <h3 class="pipeline-card-title">3. Modeling & Insights</h3>
-                    <p class="pipeline-card-desc">Transforms organized data into real-time interactive dashboards.</p>
-                </div>
-
-                <!-- Animated Connector Arrow 3-4 -->
-                <div class="pipeline-arrow-connector">
-                    <div class="arrow-line"></div>
-                    <i class="fa-solid fa-chevron-right arrow-head"></i>
-                </div>
-
-                <!-- Step 4 -->
-                <div class="pipeline-card" data-step="4">
-                    <div class="step-badge">04</div>
-                    <div class="pipeline-icon"><i class="fa-solid fa-rocket"></i></div>
-                    <h3 class="pipeline-card-title">4. Business Impact </h3>
-                    <p class="pipeline-card-desc">Delivers answers to critical questions, unifies scattered records, & drives decisions.</p>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-
+    
 <!-- SECTION 7: ABOUT & CREDENTIALS -->
 <!-- ==========================================
      ABOUT ME SECTION (Card Box & Centered CTA)
@@ -733,6 +537,76 @@
 </section>
 
 <!-- ==========================================
+     STAKEHOLDER WORKFLOW / DATA PIPELINE
+     ========================================== -->
+<section id="pipeline" class="section-padding">
+    <div class="container">
+        <!-- Section Header with Refined High-Trust Copy -->
+        <div class="section-header text-center">
+            <h2 class="section-title">How I Work With <span class="highlight">Data</span></h2>
+            <p class="section-subtitle">A proven 4-stage engineering framework engineered to transform complex datasets into scalable, revenue-driving solutions</p>
+        </div>
+
+        <!-- Outer Boundary Box -->
+        <div class="pipeline-outer-box">
+            <div class="pipeline-flow-wrapper">
+                
+                <!-- Step 1 -->
+                <div class="pipeline-card" data-step="1">
+                    <div class="step-badge">01</div>
+                    <div class="pipeline-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3 class="pipeline-card-title">1. Audit & Discovery</h3>
+                    <p class="pipeline-card-desc">Analyzes data systems, identifies bottlenecks, and defines clear business KPIs.</p>
+                </div>
+
+                <!-- Animated Connector Arrow 1-2 -->
+                <div class="pipeline-arrow-connector">
+                    <div class="arrow-line"></div>
+                    <i class="fa-solid fa-chevron-right arrow-head"></i>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="pipeline-card" data-step="2">
+                    <div class="step-badge">02</div>
+                    <div class="pipeline-icon"><i class="fa-solid fa-sitemap"></i></div>
+                    <h3 class="pipeline-card-title">2. Architecture & ETL</h3>
+                    <p class="pipeline-card-desc">Builds clean database structures and organizes raw business records.</p>
+                </div>
+
+                <!-- Animated Connector Arrow 2-3 -->
+                <div class="pipeline-arrow-connector">
+                    <div class="arrow-line"></div>
+                    <i class="fa-solid fa-chevron-right arrow-head"></i>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="pipeline-card" data-step="3">
+                    <div class="step-badge">03</div>
+                    <div class="pipeline-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3 class="pipeline-card-title">3. Modeling & Insights</h3>
+                    <p class="pipeline-card-desc">Transforms organized data into real-time interactive dashboards.</p>
+                </div>
+
+                <!-- Animated Connector Arrow 3-4 -->
+                <div class="pipeline-arrow-connector">
+                    <div class="arrow-line"></div>
+                    <i class="fa-solid fa-chevron-right arrow-head"></i>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="pipeline-card" data-step="4">
+                    <div class="step-badge">04</div>
+                    <div class="pipeline-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3 class="pipeline-card-title">4. Business Impact </h3>
+                    <p class="pipeline-card-desc">Delivers answers to critical questions, unifies scattered records, & drives decisions.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+    
+<!-- ==========================================
      INDUSTRY CERTIFICATIONS SECTION (2x2 Grid)
      ========================================== -->
 <section id="certifications" class="section-padding">
@@ -833,6 +707,129 @@
     </div>
 </section>
 
+    <!-- ==========================================
+     LIVE INTERACTIVE KPI ANALYTICS DASHBOARD
+     ========================================== -->
+<section id="dashboard" class="section-padding">
+    <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center">
+            <span class="section-badge"><i class="fa-solid fa-chart-column"></i> EXECUTIVE INTELLIGENCE</span>
+            <h2 class="section-title">Interactive <span class="highlight">KPI Analytics Dashboard</span></h2>
+            <p class="section-subtitle">Demonstrating data aggregation, dynamic filters, updates, and executive decision-making metrics.</p>
+        </div>
+
+        <!-- Dashboard Main Outer Container -->
+        <div class="dashboard-frame">
+            
+            <!-- Horizontal Filter Bar (Scrollable on Mobile) -->
+            <div class="dashboard-filter-bar">
+                <span class="filter-label"><i class="fa-solid fa-filter"></i> Dataset View:</span>
+                <button class="filter-btn active" data-view="sales"><i class="fa-solid fa-cart-shopping"></i> Sales Performance</button>
+                <button class="filter-btn" data-view="retention"><i class="fa-solid fa-users"></i> Retention Analytics</button>
+                <button class="filter-btn" data-view="scraping"><i class="fa-solid fa-bug"></i> Scraping Throughput</button>
+                <span class="status-indicator"><span class="pulse-dot"></span> Analytics</span>
+            </div>
+
+            <!-- Top 4 KPI Metric Cards -->
+            <div class="kpi-grid">
+                
+                <!-- KPI Card 1 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <span class="kpi-title">Gross Revenue Pipeline</span>
+                        <span class="kpi-icon icon-cyan"><i class="fa-solid fa-dollar-sign"></i></span>
+                    </div>
+                    <div class="kpi-value" id="kpi-val-1">$148,920.00</div>
+                    <div class="kpi-trend trend-up">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <span>+18.4% vs previous period</span>
+                    </div>
+                </div>
+
+                <!-- KPI Card 2 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <span class="kpi-title">Conversion Efficiency</span>
+                        <span class="kpi-icon icon-green"><i class="fa-solid fa-bullseye"></i></span>
+                    </div>
+                    <div class="kpi-value" id="kpi-val-2">4.82%</div>
+                    <div class="kpi-trend trend-up">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <span>+2.1% vs target rate</span>
+                    </div>
+                </div>
+
+                <!-- KPI Card 3 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <span class="kpi-title">Total Records Harvested</span>
+                        <span class="kpi-icon icon-purple"><i class="fa-solid fa-database"></i></span>
+                    </div>
+                    <div class="kpi-value" id="kpi-val-3">2,841,050</div>
+                    <div class="kpi-trend trend-neutral">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>1,420 rec/sec live stream</span>
+                    </div>
+                </div>
+
+                <!-- KPI Card 4 -->
+                <div class="kpi-card">
+                    <div class="kpi-header">
+                        <span class="kpi-title">Avg Response Latency</span>
+                        <span class="kpi-icon icon-amber"><i class="fa-solid fa-stopwatch"></i></span>
+                    </div>
+                    <div class="kpi-value" id="kpi-val-4">11.4 ms</div>
+                    <div class="kpi-trend trend-up">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>99.9% uptime SLA</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Main Charts Grid -->
+            <div class="dashboard-charts-grid">
+                
+                <!-- Line Chart Card -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Sales & Revenue Velocity Trends</h3>
+                            <p class="card-subtitle">Aggregated daily transactions across CRM & e-commerce endpoints</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="icon-btn" title="Refresh Data" id="btn-refresh"><i class="fa-solid fa-rotate"></i></button>
+                            <button class="icon-btn" title="Download Report"><i class="fa-solid fa-download"></i></button>
+                        </div>
+                    </div>
+                    <!-- Relative Container to Lock Canvas Bounds -->
+                    <div class="chart-canvas-container">
+                        <canvas id="lineChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Doughnut Chart Card -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title">Traffic & Channel Mix</h3>
+                            <p class="card-subtitle">Revenue distribution by source</p>
+                        </div>
+                    </div>
+                    <!-- Relative Container to Lock Canvas Bounds -->
+                    <div class="chart-canvas-container doughnut-container">
+                        <canvas id="doughnutChart"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+    
 <!-- SECTION 4: LIVE IN-BROWSER SQL TERMINAL ENGINE -->
     <section class="sql-terminal-section" id="sql-terminal" data-aos="fade-up">
         <div class="section-header">
