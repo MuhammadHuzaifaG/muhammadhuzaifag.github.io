@@ -1148,3 +1148,49 @@ window.addEventListener('scroll', () => {
         navbar.classList.remove('scrolled');
     }
 });
+
+(() => {
+    const loader = document.getElementById('page-loader');
+    if (!loader) return;
+
+    const minimumDisplayTime = 350;
+    const exitAnimationTime = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+    ).matches ? 50 : 750;
+
+    const startTime = performance.now();
+    let isFinished = false;
+
+    const finishLoading = () => {
+        if (isFinished) return;
+        isFinished = true;
+
+        const remainingDisplayTime = Math.max(
+            0,
+            minimumDisplayTime - (performance.now() - startTime)
+        );
+
+        window.setTimeout(() => {
+            loader.classList.add('is-ready');
+            document.body.classList.remove('is-loading');
+
+            window.requestAnimationFrame(() => {
+                loader.classList.add('is-leaving');
+
+                window.setTimeout(() => {
+                    loader.remove();
+                }, exitAnimationTime);
+            });
+        }, remainingDisplayTime);
+    };
+
+    window.addEventListener('load', finishLoading, { once: true });
+
+    // Prevent a broken or unusually slow resource from trapping the visitor.
+    window.setTimeout(finishLoading, 10000);
+
+    // Also handle the case where this script runs after the page has loaded.
+    if (document.readyState === 'complete') {
+        finishLoading();
+    }
+})();
