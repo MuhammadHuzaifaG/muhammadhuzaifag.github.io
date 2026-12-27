@@ -1115,6 +1115,8 @@ body {
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
     padding: 2.2rem;
+    display: flex;
+    flex-direction: column;
     transition: all var(--transition-normal);
 }
 
@@ -1134,7 +1136,8 @@ body {
 }
 
 .service-title { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.8rem; color: var(--text-primary); }
-.service-desc { color: var(--text-secondary); font-size: 0.95rem; font-weight: 500; }
+.service-desc { color: var(--text-secondary); font-size: 0.95rem; font-weight: 500; line-height: 1.7; }
+.service-desc strong { color: var(--accent-text); font-weight: 700; }
 
 /* ==========================================
    ABOUT ME CARD WRAPPER & ANIMATIONS
@@ -1503,57 +1506,21 @@ body {
 }
 
 /* ==========================================
-   SKILLS CAROUSEL SECTION (Matching Image Style)
+   STATIC TECHNICAL SKILLS LIST
    ========================================== */
 #skills {
     background-color: var(--bg-dark);
-    overflow: hidden;
 }
 
-.skills-marquee-wrapper {
-    width: 100%;
-    overflow: hidden;
-    position: relative;
-    padding: 0.75rem 0;
-    /* Soft gradient fade on left and right edges */
-    mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
-}
-
-.margin-top-sm {
-    margin-top: 0.75rem;
-}
-
-.skills-track {
+.skills-list {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
-    width: max-content;
-    will-change: transform;
-}
-
-/* Row 1 Infinite Scroll (Left) */
-.track-left {
-    animation: scrollLeft 35s linear infinite;
-}
-
-/* Row 2 Infinite Scroll (Right) */
-.track-right {
-    animation: scrollRight 40s linear infinite;
-}
-
-/* Pause whole track on hover */
-.skills-marquee-wrapper:hover .skills-track {
-    animation-play-state: paused;
-}
-
-@keyframes scrollLeft {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-}
-
-@keyframes scrollRight {
-    0% { transform: translateX(-50%); }
-    100% { transform: translateX(0); }
+    max-width: 1000px;
+    margin: 2rem auto 0;
+    padding: 0;
+    list-style: none;
 }
 
 /* Pill / Capsule Badge Style (Exact Match to Design) */
@@ -2202,12 +2169,16 @@ html[data-theme="dark"] .skill-card svg {
     bottom: 30px;
     right: 30px;
     width: 360px;
+    height: min(520px, calc(100vh - 48px));
+    height: min(520px, calc(100dvh - 48px));
     background: var(--bg-surface);
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-subtle);
     z-index: 2000;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
     transition: all var(--transition-normal);
 }
 
@@ -2221,6 +2192,7 @@ html[data-theme="dark"] .skill-card svg {
     background: var(--bg-surface-elevated);
     padding: 14px 18px;
     display: flex;
+    flex: 0 0 auto;
     align-items: center;
     justify-content: space-between;
     cursor: pointer;
@@ -2239,7 +2211,8 @@ html[data-theme="dark"] .skill-card svg {
 .chat-close-btn { background: none; border: none; color: var(--text-secondary); cursor: pointer; }
 
 .chat-body {
-    height: 280px;
+    flex: 1 1 auto;
+    min-height: 0;
     padding: 1rem;
     overflow-y: auto;
     display: flex;
@@ -2262,6 +2235,7 @@ html[data-theme="dark"] .skill-card svg {
 
 .chat-input-area {
     padding: 10px;
+    flex: 0 0 auto;
     border-top: 1px solid var(--border-color);
     display: flex;
     gap: 8px;
@@ -2288,6 +2262,25 @@ html[data-theme="dark"] .skill-card svg {
     cursor: pointer;
 }
 [data-theme="dark"] #chat-send { color: #050b14; }
+
+.chat-widget.collapsed .chat-body,
+.chat-widget.collapsed .chat-input-area {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .chat-widget {
+        right: 16px;
+        bottom: 16px;
+        width: min(360px, calc(100vw - 32px));
+        height: min(520px, calc(100vh - 32px));
+        height: min(520px, calc(100dvh - 32px));
+    }
+
+    .chat-widget.collapsed {
+        width: min(180px, calc(100vw - 32px));
+    }
+}
 
 /* ==========================================================================
    9. KEYFRAME ANIMATIONS & RESPONSIVE BREAKPOINTS
