@@ -3300,3 +3300,204 @@ body.is-loading {
         transition-duration: 1ms;
     }
 }
+/* SCHEDULE MEETING */
+.meeting-launcher {
+    position: fixed;
+    right: 30px;
+    bottom: 96px;
+    z-index: 1999;
+    display: flex;
+    min-width: 205px;
+    min-height: 58px;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 12px 7px 7px;
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-full);
+    background: linear-gradient(
+        135deg,
+        var(--bg-surface-elevated),
+        var(--bg-surface)
+    );
+    color: var(--text-primary);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    font-family: inherit;
+    cursor: pointer;
+    transition:
+        transform 0.24s ease,
+        border-color 0.24s ease,
+        box-shadow 0.24s ease;
+}
+
+.meeting-launcher:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-text);
+    box-shadow:
+        0 16px 38px rgba(0, 0, 0, 0.34),
+        0 0 24px rgba(0, 242, 254, 0.16);
+}
+
+.meeting-launcher:focus-visible,
+.meeting-close:focus-visible,
+.meeting-button:focus-visible {
+    outline: 3px solid var(--accent-text);
+    outline-offset: 4px;
+}
+
+.meeting-launcher-icon {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d9e8, #4facfe);
+    color: #061224;
+    font-size: 1.05rem;
+    box-shadow: 0 8px 20px rgba(0, 217, 232, 0.25);
+}
+
+.meeting-launcher-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.meeting-launcher-copy strong {
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.meeting-launcher-copy small {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--text-muted);
+    font-size: 0.61rem;
+}
+
+.meeting-launcher-copy small i {
+    color: var(--accent-text);
+}
+
+.meeting-popup {
+    position: fixed;
+    right: 30px;
+    bottom: 166px;
+    z-index: 1998;
+    width: min(310px, calc(100vw - 32px));
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px) scale(0.96);
+    transform-origin: bottom right;
+    transition:
+        opacity 0.22s ease,
+        visibility 0.22s ease,
+        transform 0.22s ease;
+}
+
+.meeting-popup.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.meeting-popup-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.meeting-popup-heading strong {
+    font-size: 0.88rem;
+}
+
+.meeting-popup-heading button {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--bg-surface-elevated);
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.meeting-popup p {
+    margin: 9px 0 12px;
+    color: var(--text-secondary);
+    font-size: 0.79rem;
+    line-height: 1.5;
+}
+
+.meeting-button {
+    display: flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #00d9e8;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, #00d9e8, #4facfe);
+    color: #061224;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(0, 217, 232, 0.22);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.meeting-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(0, 217, 232, 0.32);
+}
+
+.meeting-button .fa-arrow-up-right-from-square {
+    font-size: 0.68rem;
+}
+
+.meeting-secure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 9px;
+    color: var(--text-muted);
+    font-size: 0.62rem;
+}
+
+.meeting-secure i {
+    color: var(--accent-text);
+}
+
+@media (max-width: 600px) {
+    .meeting-launcher {
+        right: 16px;
+        bottom: 82px;
+        min-width: 190px;
+    }
+
+    .meeting-popup {
+        right: 16px;
+        bottom: 150px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .meeting-launcher,
+    .meeting-popup,
+    .meeting-button {
+        transition: none;
+    }
+}
