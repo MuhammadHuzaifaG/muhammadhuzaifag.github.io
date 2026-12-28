@@ -3501,3 +3501,51 @@ body.is-loading {
         transition: none;
     }
 }
+/* branding and size of schedule meeting and also for AI chatbox */
+/* Keep the expanded chat and meeting panels visually consistent */
+:root {
+    --floating-panel-width: 360px;
+}
+
+.chat-widget:not(.collapsed),
+.meeting-popup {
+    box-sizing: border-box;
+    width: min(var(--floating-panel-width), calc(100vw - 32px));
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-subtle);
+}
+
+/* Use the same theme-aware accent as the chat send button */
+.meeting-launcher-icon,
+.meeting-button {
+    background: var(--accent-text);
+    border-color: var(--accent-text);
+    color: #fff;
+}
+
+[data-theme="dark"] .meeting-launcher-icon,
+[data-theme="dark"] .meeting-button {
+    color: #050b14;
+}
+
+.meeting-launcher-icon {
+    box-shadow: var(--shadow-glow);
+}
+
+.meeting-button {
+    box-shadow: var(--shadow-glow);
+}
+
+.meeting-button:hover {
+    box-shadow: var(--shadow-glow);
+}
+
+@media (max-width: 600px) {
+    .chat-widget:not(.collapsed),
+    .meeting-popup {
+        width: min(var(--floating-panel-width), calc(100vw - 32px));
+    }
+}
