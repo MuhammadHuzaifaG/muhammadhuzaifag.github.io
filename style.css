@@ -3503,6 +3503,7 @@ body.is-loading {
         transition: none;
     }
 }
+
 /* branding and size of schedule meeting and also for AI chatbox */
 /* Keep the expanded chat and meeting panels visually consistent */
 :root {
@@ -3520,80 +3521,34 @@ body.is-loading {
     box-shadow: var(--shadow-subtle);
 }
 
-/* Match the floating controls to the site's primary button branding */
-.chat-widget.collapsed,
-.meeting-launcher,
+/* Use the same theme-aware accent as the chat send button */
+.meeting-launcher-icon,
 .meeting-button {
-    background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
-    border-color: transparent;
+    background: var(--accent-text);
+    border-color: var(--accent-text);
+    color: #fff;
+}
+
+[data-theme="dark"] .meeting-launcher-icon,
+[data-theme="dark"] .meeting-button {
     color: #050b14;
-    box-shadow: var(--shadow-glow);
-    transition: all var(--transition-fast);
-}
-
-[data-theme="light"] .chat-widget.collapsed,
-[data-theme="light"] .meeting-launcher,
-[data-theme="light"] .meeting-button {
-    background: linear-gradient(135deg, #0284c7, #0284c7);
-    color: #ffffff;
-}
-
-.chat-widget.collapsed .chat-header {
-    padding-right: 12px;
-    padding-left: 12px;
-    border-bottom: 0;
-    background: transparent;
-}
-
-.chat-widget.collapsed .chat-title,
-.chat-widget.collapsed .chat-close-btn {
-    color: #050b14;
-}
-
-[data-theme="light"] .chat-widget.collapsed .chat-title,
-[data-theme="light"] .chat-widget.collapsed .chat-close-btn {
-    color: #ffffff;
 }
 
 .meeting-launcher-icon {
-    background: rgba(5, 11, 20, 0.12);
-    color: inherit;
-    box-shadow: none;
+    box-shadow: var(--shadow-glow);
 }
 
-[data-theme="light"] .meeting-launcher-icon {
-    background: rgba(255, 255, 255, 0.18);
+.meeting-button {
+    box-shadow: var(--shadow-glow);
 }
 
-.meeting-launcher-copy small,
-.meeting-launcher-copy small i {
-    color: inherit;
-}
-
-.meeting-launcher-copy small {
-    opacity: 0.8;
-}
-
-/* Use the same lift and hover shadow as .btn-primary */
-.chat-widget.collapsed:hover,
-.meeting-launcher:hover,
 .meeting-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(2, 132, 199, 0.4);
+    box-shadow: var(--shadow-glow);
 }
 
 @media (max-width: 600px) {
     .chat-widget:not(.collapsed),
     .meeting-popup {
         width: min(var(--floating-panel-width), calc(100vw - 32px));
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .chat-widget.collapsed,
-    .meeting-launcher,
-    .meeting-popup,
-    .meeting-button {
-        transition: none;
     }
 }
