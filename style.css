@@ -3307,8 +3307,9 @@ body.is-loading {
     bottom: 96px;
     z-index: 1999;
     display: flex;
-    min-width: 205px;
-    min-height: 58px;
+    width: 180px;
+    min-width: 180px;
+    min-height: 52px;
     align-items: center;
     gap: 10px;
     padding: 7px 12px 7px 7px;
@@ -3485,7 +3486,8 @@ body.is-loading {
     .meeting-launcher {
         right: 16px;
         bottom: 82px;
-        min-width: 190px;
+        width: min(180px, calc(100vw - 32px));
+        min-width: 0;
     }
 
     .meeting-popup {
@@ -3518,34 +3520,80 @@ body.is-loading {
     box-shadow: var(--shadow-subtle);
 }
 
-/* Use the same theme-aware accent as the chat send button */
-.meeting-launcher-icon,
+/* Match the floating controls to the site's primary button branding */
+.chat-widget.collapsed,
+.meeting-launcher,
 .meeting-button {
-    background: var(--accent-text);
-    border-color: var(--accent-text);
-    color: #fff;
+    background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+    border-color: transparent;
+    color: #050b14;
+    box-shadow: var(--shadow-glow);
+    transition: all var(--transition-fast);
 }
 
-[data-theme="dark"] .meeting-launcher-icon,
-[data-theme="dark"] .meeting-button {
+[data-theme="light"] .chat-widget.collapsed,
+[data-theme="light"] .meeting-launcher,
+[data-theme="light"] .meeting-button {
+    background: linear-gradient(135deg, #0284c7, #0284c7);
+    color: #ffffff;
+}
+
+.chat-widget.collapsed .chat-header {
+    padding-right: 12px;
+    padding-left: 12px;
+    border-bottom: 0;
+    background: transparent;
+}
+
+.chat-widget.collapsed .chat-title,
+.chat-widget.collapsed .chat-close-btn {
     color: #050b14;
 }
 
+[data-theme="light"] .chat-widget.collapsed .chat-title,
+[data-theme="light"] .chat-widget.collapsed .chat-close-btn {
+    color: #ffffff;
+}
+
 .meeting-launcher-icon {
-    box-shadow: var(--shadow-glow);
+    background: rgba(5, 11, 20, 0.12);
+    color: inherit;
+    box-shadow: none;
 }
 
-.meeting-button {
-    box-shadow: var(--shadow-glow);
+[data-theme="light"] .meeting-launcher-icon {
+    background: rgba(255, 255, 255, 0.18);
 }
 
+.meeting-launcher-copy small,
+.meeting-launcher-copy small i {
+    color: inherit;
+}
+
+.meeting-launcher-copy small {
+    opacity: 0.8;
+}
+
+/* Use the same lift and hover shadow as .btn-primary */
+.chat-widget.collapsed:hover,
+.meeting-launcher:hover,
 .meeting-button:hover {
-    box-shadow: var(--shadow-glow);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(2, 132, 199, 0.4);
 }
 
 @media (max-width: 600px) {
     .chat-widget:not(.collapsed),
     .meeting-popup {
         width: min(var(--floating-panel-width), calc(100vw - 32px));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .chat-widget.collapsed,
+    .meeting-launcher,
+    .meeting-popup,
+    .meeting-button {
+        transition: none;
     }
 }
