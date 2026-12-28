@@ -1141,7 +1141,48 @@ LIMIT 5;</textarea>
             <button id="chat-send" aria-label="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
         </div>
     </div>
-<!--loader-->
+<!-- SCHEDULE MEETING -->
+    <button id="meeting-launcher" class="meeting-launcher"
+        type="button" aria-controls="meeting-popup" aria-expanded="false">
+    <span class="meeting-launcher-icon">
+        <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+    </span>
+    <span class="meeting-launcher-copy">
+        <strong>Schedule a meeting</strong>
+        <small>
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            Secure scheduling
+        </small>
+    </span>
+</button>
+
+<div id="meeting-popup" class="meeting-popup"
+     role="dialog" aria-label="Schedule a meeting" aria-hidden="true">
+    <div class="meeting-popup-heading">
+        <strong>Let’s discuss your project</strong>
+        <button id="meeting-close" type="button"
+                aria-label="Close meeting popup">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <p>Choose a convenient time for a short consultation.</p>
+
+    <a href="https://cal.com/muhammad-huzaifa"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="meeting-button">
+        <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+        <span>Open calendar</span>
+        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+    </a>
+
+    <small class="meeting-secure">
+        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+        Secure scheduling service
+    </small>
+</div>
+    <!--loader-->
     <body class="dark-mode is-loading">
 
     <div id="page-loader"
