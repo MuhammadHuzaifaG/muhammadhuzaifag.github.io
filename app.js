@@ -1194,3 +1194,49 @@ window.addEventListener('scroll', () => {
         finishLoading();
     }
 })();
+
+/* SCHEDULE MEETING */
+const meetingLauncher = document.getElementById('meeting-launcher');
+const meetingPopup = document.getElementById('meeting-popup');
+const meetingClose = document.getElementById('meeting-close');
+
+function setMeetingPopup(open) {
+    if (!meetingLauncher || !meetingPopup) return;
+
+    meetingPopup.classList.toggle('open', open);
+    meetingPopup.setAttribute('aria-hidden', String(!open));
+    meetingLauncher.setAttribute('aria-expanded', String(open));
+
+    if (open) {
+        meetingClose?.focus();
+    } else {
+        meetingLauncher?.focus();
+    }
+}
+
+meetingLauncher?.addEventListener('click', () => {
+    setMeetingPopup(!meetingPopup.classList.contains('open'));
+});
+
+meetingClose?.addEventListener('click', () => {
+    setMeetingPopup(false);
+});
+
+document.addEventListener('click', (event) => {
+    if (
+        meetingPopup?.classList.contains('open') &&
+        !meetingPopup.contains(event.target) &&
+        !meetingLauncher.contains(event.target)
+    ) {
+        setMeetingPopup(false);
+    }
+});
+
+document.addEventListener('keydown', (event) => {
+    if (
+        event.key === 'Escape' &&
+        meetingPopup?.classList.contains('open')
+    ) {
+        setMeetingPopup(false);
+    }
+});
