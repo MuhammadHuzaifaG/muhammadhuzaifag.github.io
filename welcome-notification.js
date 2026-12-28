@@ -227,7 +227,7 @@
 
         setTimeout(() => {
             if (!removed) toast.classList.add('is-visible');
-        }, 700);
+        }, 5000);
 
         autoDismiss = setTimeout(dismiss, 9700);
     }
