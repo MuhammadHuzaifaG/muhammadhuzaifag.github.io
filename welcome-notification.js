@@ -232,13 +232,33 @@
         autoDismiss = setTimeout(dismiss, 9700);
     }
 
+/* load after loader */
+        function initAfterPageLoader() {
+        const loader = document.getElementById('page-loader');
+
+        if (!loader) {
+            initWelcomeToast();
+            return;
+        }
+
+        const observer = new MutationObserver(() => {
+            if (!document.getElementById('page-loader')) {
+                observer.disconnect();
+                initWelcomeToast();
+            }
+        });
+
+        observer.observe(document.body, {
+            childList: true,
+            subtree: true
+        });
+    }
+
     if (document.readyState === 'loading') {
-        document.addEventListener(
-            'DOMContentLoaded',
-            initWelcomeToast,
-            { once: true }
-        );
+        document.addEventListener('DOMContentLoaded', initAfterPageLoader, {
+            once: true
+        });
     } else {
-        initWelcomeToast();
+        initAfterPageLoader();
     }
 })();
